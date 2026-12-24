@@ -16,43 +16,51 @@
 ## 🛠️ Technologies I'm Learning
 <table>
   <tr>
-    <td width="33.33%" align="left">
+    <td width="50%" align="left">
       <img src="assets/logos/icons8-html-5.svg" width="20" height="20" /> <b>HTML5</b><br>
-      <code>▰▰▰▰▰▱▱▱▱▱</code> <b>50%</b>
+      <code>▰▰▰▰▰▰▰▰▱▱</code> <b>80%</b>
     </td>
-    <td width="33.33%" align="left">
+    <td width="50%" align="left">
+      <img src="assets/logos/icons8-css3.svg" width="20" height="20" /> <b>CSS3</b><br>
+      <code>▰▰▰▰▰▰▰▱▱▱</code> <b>75%</b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left">
       <img src="assets/logos/icons8-java.svg" width="20" height="20" /> <b>Java</b><br>
+      <code>▰▰▰▰▰▰▱▱▱▱</code> <b>60%</b>
+    </td>
+    <td width="50%" align="left">
+      <img src="assets/logos/icons8-php.svg" width="20" height="20" /> <b>PHP</b><br>
       <code>▰▰▰▰▰▱▱▱▱▱</code> <b>50%</b>
     </td>
-    <td width="33.33%" align="left">
+  </tr>
+  <tr>
+    <td width="50%" align="left">
+      <img src="assets/logos/icons8-python.svg" width="20" height="20" /> <b>Python</b><br>
+      <code>▰▰▰▰▰▱▱▱▱▱</code> <b>50%</b>
+    </td>
+    <td width="50%" align="left">
       <img src="assets/logos/icons8-oracle.svg" width="20" height="20" /> <b>Oracle DB</b><br>
       <code>▰▰▰▰▱▱▱▱▱▱</code> <b>45%</b>
     </td>
   </tr>
   <tr>
-    <td width="33.33%" align="left">
-      <img src="assets/logos/icons8-css3.svg" width="20" height="20" /> <b>CSS3</b><br>
-      <code>▰▰▰▱▱▱▱▱▱▱</code> <b>30%</b>
+    <td width="50%" align="left">
+      <img src="assets/logos/icons8-javascript.svg" width="20" height="20" /> <b>JavaScript</b><br>
+      <code>▰▰▰▱▱▱▱▱▱▱</code> <b>35%</b>
     </td>
-    <td width="33.33%" align="left">
+    <td width="50%" align="left">
       <img src="assets/logos/icons8-mysql.svg" width="20" height="20" /> <b>MySQL</b><br>
       <code>▰▰▰▱▱▱▱▱▱▱</code> <b>30%</b>
     </td>
-    <td width="33.33%" align="left">
-      <img src="assets/logos/icons8-javascript.svg" width="20" height="20" /> <b>JavaScript</b><br>
-      <code>▰▰▱▱▱▱▱▱▱▱</code> <b>20%</b>
-    </td>
   </tr>
   <tr>
-    <td width="33.33%" align="left">
-      <img src="assets/logos/icons8-php.svg" width="20" height="20" /> <b>PHP</b><br>
-      <code>▰▰▱▱▱▱▱▱▱▱</code> <b>20%</b>
-    </td>
-    <td width="33.33%" align="left">
+    <td width="50%" align="left">
       <img src="assets/logos/icons8-typescript.svg" width="20" height="20" /> <b>TypeScript</b><br>
       <code>▰▱▱▱▱▱▱▱▱▱</code> <b>5%</b>
     </td>
-    <td width="33.33%" align="left">
+    <td width="50%" align="left">
       <img src="assets/logos/icons8-mongodb.svg" width="20" height="20" /> <b>MongoDB</b><br>
       <code>▰▱▱▱▱▱▱▱▱▱</code> <b>5%</b>
     </td>
